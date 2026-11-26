@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Rain Detection and Weather Alert System — Arduino course project">
+  <title>Smart Rain | Arduino Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #172b3a;
+      background: #f5f8fa;
+      line-height: 1.6;
+    }
+    header {
+      background: #173f57;
+      color: white;
+      text-align: center;
+      padding: 48px 20px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 38px; }
+    header p { margin: 0; opacity: .9; }
+    main { max-width: 900px; margin: auto; padding: 24px 20px 40px; }
+    section {
+      background: white;
+      border: 1px solid #dde6ec;
+      border-radius: 10px;
+      padding: 22px;
+      margin-bottom: 20px;
+    }
+    h2 { margin-top: 0; color: #173f57; }
+    ul { padding-left: 22px; }
+    .status { display: flex; gap: 12px; flex-wrap: wrap; }
+    .status div {
+      flex: 1 1 180px;
+      border: 1px solid #dde6ec;
+      border-radius: 8px;
+      padding: 14px;
+      text-align: center;
+    }
+    .green { border-top: 5px solid #35a853; }
+    .yellow { border-top: 5px solid #f2b94b; }
+    .red { border-top: 5px solid #d64a45; }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #ccd8df;
+    }
+    footer { text-align: center; color: #697883; padding: 20px; }
+    @media (max-width: 650px) {
+      header h1 { font-size: 28px; }
+      .gallery { grid-template-columns: 1fr; }
+      .gallery img { height: 300px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Smart Rain Detection System</h1>
+    <p>Arduino Course Project</p>
+    <p><strong>Athul Babu Manayil</strong> &nbsp; | &nbsp; Group 4250Z</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Project Purpose</h2>
+      <p>This system detects rainfall using a rain sensor. It displays the weather condition on an LCD and uses LEDs to show different rain levels.</p>
+    </section>
+
+    <section>
+      <h2>Components Used</h2>
+      <ul>
+        <li>Arduino Uno</li>
+        <li>Rain sensor module</li>
+        <li>16×2 LCD display</li>
+        <li>Green, yellow and red LEDs</li>
+        <li>Resistors and connecting wires</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How It Works</h2>
+      <ol>
+        <li>The rain sensor detects water.</li>
+        <li>The Arduino reads the sensor value.</li>
+        <li>The value is compared with set levels.</li>
+        <li>The LCD shows the weather status.</li>
+        <li>The correct LED turns on as a warning.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Rain Levels</h2>
+      <div class="status">
+        <div class="green"><strong>Green LED</strong><br>No Rain</div>
+        <div class="yellow"><strong>Yellow LED</strong><br>Light Rain</div>
+        <div class="red"><strong>Red LED</strong><br>Heavy Rain</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Project Images</h2>
+      <div class="gallery">
+        <img src="1.jpeg" alt="Complete Arduino rain sensor system">
+        <img src="2.jpeg" alt="LCD showing no rain">
+        <img src="3.jpeg" alt="LCD showing rain detection">
+      </div>
+    </section>
+  </main>
+
+  <footer>Smart Rain Detection and Weather Alert System</footer>
+</body>
+</html>
